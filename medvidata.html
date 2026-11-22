@@ -1,203 +1,227 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
-<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+    crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
 </head>
+
 <body>
-    <nav class="navbar sm:navbar-expand bg-1 fg-2 ">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">Medvědí jáma</a>
-    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon" aria-hidden="true"></span>
-    </button>
-    <dialog class="drawer drawer-end" tabindex="-1" id="navbarNavAltMarkup" aria-labelledby="navbarNavAltMarkupLabel">
-      <div class="drawer-header">
-        <h5 class="drawer-title" id="navbarNavAltMarkupLabel">Menu</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-      </div>
-      <div class="drawer-body">
-        <div class="nav nav-pills navbar-nav">
-          <a class="nav-link" href="index.html">Domů</a>
-          <a class="nav-link" href="medvedi.html">Naši medvědi</a>
-          <a class="nav-link active" aria-current="page" href="medvidata.html">Medvíďata</a>
-          <a class="nav-link" href="plemeno.html">O plemeni a péče</a>
-          <a class="nav-link" href="kontakt.html">Kontakt a rezervace</a>
-          
-        </div>
-      </div>
-    </dialog>
-  </div>
-</nav>
-
-<div class="p-3 mb-2 bg-2">
-<div class="container alighn-items-center">
-
-  <div class="container text-center">
-    <div class="card card-body">
-  <h1 class="fw-bold">Medvíďata</h1> 
-  <p>Aktuálně dostupná mláďata a plánované vrhy v naší stanici</p> 
-</div>
- 
-</div> 
-<div class="row g-4 justify-content-center d-flex gap-5 py-4 ">
-<div class="card" style="width: 23rem;">
-  <img src="mladata/barnabas_junior.jpg" class="card-img-top" alt="Barnabáš Junior">
-  <div class="card-body">
-    <h1 class="card-title">Barnabáš Junior</h1>
-    <p class="card-text">Zvědavý, velmi hravý a přátelský k lidem. Rád objevuje nové překážky ve výběhu.</p>
-  </div>
-  <ul class="list-group list-group-flush">
-    <li class="list-group-item"><strong>Stav:</strong> <span class="badge bg-success">Volné</span></li>
-    <li class="list-group-item"><strong>Rodiče:</strong> Barnabáš a Mia</li>
-    <li class="list-group-item"><strong>K odběru od:</strong> 15. května 2026</li>
-  </ul>
-  <div class="card-body flex-row gap-4">
-    <a href="medvedi.html" class="card-link">Karty rodičů</a>
-    <a href="#" class="card-link" data-bs-toggle="modal" data-bs-target="#reservationModal">Zažádat o rezervaci</a>
-  </div>
-</div>
-
-<div class="card" style="width: 23rem;">
-  <img src="mladata/cernoch_junior.jpg" class="card-img-top" alt="Černoch Jr.">
-  <div class="card-body">
-    <h1 class="card-title">Černoch Jr.</h1>
-    <p class="card-text">Klidnější povaha, má rád vodní hrátky a odpočinek v chladivém stínu.</p>
-  </div>
-  <ul class="list-group list-group-flush">
-    <li class="list-group-item"><strong>Stav:</strong> <span class="badge bg-warning text-dark">Rezervace</span></li>
-    <li class="list-group-item"><strong>Rodiče:</strong> Černoch a Khalifa</li>
-    <li class="list-group-item"><strong>K odběru od:</strong> Ihned</li>
-  </ul>
-  <div class="card-body flex-row gap-4">
-    <a href="medvedi.html" class="card-link">Karty rodičů</a>
-    <a href="#" class="card-link text-muted disabled">V rezervaci</a>
-  </div>
-</div>
-
-<div class="card" style="width: 23rem;">
-  <img src="mladata/nosik_2.jpg" class="card-img-top" alt="Nosík II.">
-  <div class="card-body">
-    <h1 class="card-title">Nosík II.</h1>
-    <p class="card-text">Už dělá radost ve svém novém stálém domově v partnerské stanici.</p>
-  </div>
-  <ul class="list-group list-group-flush">
-    <li class="list-group-item"><strong>Stav:</strong> <span class="badge bg-secondary">V novém domově</span></li>
-    <li class="list-group-item"><strong>Rodiče:</strong> Nosík a Mia</li>
-    <li class="list-group-item"><strong>Odešel do:</strong> ZOO Lesní Království</li>
-  </ul>
-  <div class="card-body flex-row gap-4">
-    <a href="medvedi.html" class="card-link">Karty rodičů</a>
-    <a href="#" class="card-link text-muted disabled">Adopce dokončena</a>
-  </div>
-</div>
-</div>
-
-
-<h1>Plánované vrhy</h1>
-<div class="card ">
-  <div class="card-body">
-    <div class="badge bg-info text-dark fs-lg">Očekáváme Léto 2026</div>
-    <p class="card-title fw-bold fs-xl">Vrh "A" – Jindra × Khalifa</p>
-    <p class="card-text text-muted mb-1"><strong>Předpokládané termíny:</strong> Červen / Červenec 2026</p>
-    <p class="card-text">Očekáváme mláďata s velmi klidnou povahou, vhodná pro rozsáhlé lesní výběhy a přírodní rezervace. Skvělý genetický předpoklad pro pevné zdraví.</p>
-    <button type="button" class="btn btn-outline-primary rounded-pill mt-2" data-bs-toggle="modal" data-bs-target="#waitlistModal">
-      Přidat se na čekací listinu
-    </button>
-  </div>
-</div>
-
-
-<div class="card">
-  <div class="card-body">
-    <div class="badge bg-info text-dark fs-lg">Očekáváme Podzim 2026</div>
-    <p class="card-title fw-bold fs-xl">Vrh "B" – Barnabáš × Khalifa</p>
-    <p class="card-text text-muted mb-1"><strong>Předpokládané termíny:</strong> Říjen 2026</p>
-    <p class="card-text">Předpoklad aktivních a průzkumných jedinců s výraznou stavbou těla. Linie se špičkovou veterinární historií.</p>
-    <button type="button" class="btn btn-outline-primary rounded-pill mt-2" data-bs-toggle="modal" data-bs-target="#waitlistModal">
-      Přidat se na čekací listinu
-    </button>
-  </div>
-</div>
-
-<div class="p-3 mb-2 bg-2">
-  <div class="card badge bg-info text-dark">
-    <div class="card-body">
-      <h1 class="card-title fw-bold">Co je zahrnuto v ceně / adopčním poplatku?</h1>
-      <p class="card-text text-muted mb-3">Kompletní balíček péče, který zajišťujeme ke každému mláděti:</p>
-      <div class="mb-0">
-        <p class="mb-2"><strong>Čip & Pas:</strong> Mikročip dle mezinárodních standardů a vystavený evropský pet pas.</p>
-        <p class="mb-2"><strong>Očkování & Zdraví:</strong> Kompletní preventivní očkování, odčervení a potvrzená DNA profilace.</p>
-        <p class="mb-0"><strong>Balíček & Servis:</strong> Startovací výbava na první dny + doživotní chovatelské poradenství.</p>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="p-3 mb-2 bg-2 py-4 justify-content-center align-items-center text-center">
-  <h1 class="fw-bold mb-2">Co je zahrnuto v ceně / adopčním poplatku?</h1>
-  <p class="text-muted mb-4">Kompletní balíček péče, který zajišťujeme ke každému mláděti:</p>
-
-  <div class="card mb-3">
-    <div class="card-body">
-      <span class="badge bg-info">1</span>
-      <strong>Čip & Pas:</strong> Mikročip dle mezinárodních standardů a vystavený evropský pet pas.
-    </div>
-  </div>
-
-  <div class="card mb-3">
-    <div class="card-body">
-      <span class="badge bg-info">2</span>
-      <strong>Očkování & Zdraví:</strong> Kompletní preventivní očkování, odčervení a potvrzená DNA profilace.
-    </div>
-  </div>
-
-  <div class="card">
-    <div class="card-body">
-      <span class="badge bg-info ">3</span>
-      <strong>Balíček & Servis:</strong> Startovací výbava na první dny + doživotní chovatelské poradenství.
-    </div>
-  </div>
-</div>
-<div class="card">
-  <div class="card-header">Často kladené dotazy (FAQ)</div>
-  <div class="card-body">
-    <h1 class="card-title">Co je zahrnuto v adopčním poplatku</h1>
-    <p class="card-text">Kliknutím na jednotlivá tlačítka si můžete zobrazit podrobnosti k jednotlivým položkám:</p>
-    
-    <p class="d-inline-flex gap-1 mb-3">
-      <button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWidthExample1" aria-expanded="false" aria-controls="collapseWidthExample1">
-        Jak probíhá platba a rezervační poplatek?
+  <nav class="navbar sm:navbar-expand bg-1 fg-2 ">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Medvědí jáma</a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavAltMarkup"
+        aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
       </button>
-      <div class="collapse collapse-horizontal" id="collapseWidthExample1">
-        <div class="card card-body" >
-          Při podpisu rezervační smlouvy se hradí záloha (zpravidla 30 % z celkové částky). Zbývající část je splatná nejpozději v den odběru převodem nebo v hotovosti.
+      <dialog class="drawer drawer-end" tabindex="-1" id="navbarNavAltMarkup" aria-labelledby="navbarNavAltMarkupLabel">
+        <div class="drawer-header">
+          <h5 class="drawer-title" id="navbarNavAltMarkupLabel">Menu</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
         </div>
-      </div>
-      <button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWidthExample2" aria-expanded="false" aria-controls="collapseWidthExample2">
-        Zajišťujete i bezpečnou dopravu?
-      </button>
-      <div class="collapse collapse-horizontal" id="collapseWidthExample2">
-        <div class="card card-body" >
-          Preferujeme osobní odběr přímo v naší záchranné stanici. V odůvodněných případech a po dohodě lze domluvit certifikovaný převoz do schválených rezervačních výběhů.
-        </div>
-      </div>
-      <button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWidthExample3" aria-expanded="false" aria-controls="collapseWidthExample3">
-        Co si připravit na první dny?
-      </button>
-      <div class="collapse collapse-horizontal" id="collapseWidthExample3">
-        <div class="card card-body" >
-          Dostanete od nás startovací balíček obsahující krmivo na první dny a deku s pachem matky. Doma je potřeba mít připravený bezpečný výběh, misky a základní enrichment prvky.
-        </div>
-      </div>
-    <p>
+        <div class="drawer-body">
+          <div class="nav nav-pills navbar-nav">
+            <a class="nav-link" href="index.html">Domů</a>
+            <a class="nav-link" href="medvedi.html">Naši medvědi</a>
+            <a class="nav-link active" aria-current="page" href="medvidata.html">Medvíďata</a>
+            <a class="nav-link" href="plemeno.html">O plemeni a péče</a>
+            <a class="nav-link" href="kontakt.html">Kontakt a rezervace</a>
 
+          </div>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+
+  <div class="p-3 mb-2 bg-2">
+    <div class="container alighn-items-center">
+
+      <div class="container text-center">
+        <div class="card card-body">
+          <h1 class="fw-bold">Medvíďata</h1>
+          <p>Aktuálně dostupná mláďata a plánované vrhy v naší stanici</p>
+        </div>
+
+      </div>
+      <div class="row g-4 justify-content-center d-flex gap-5 py-4 ">
+        <div class="card" style="width: 23rem;">
+          <img src="mladata/barnabas_junior.jpg" class="card-img-top" alt="Barnabáš Junior">
+          <div class="card-body">
+            <h1 class="card-title">Barnabáš Junior</h1>
+            <p class="card-text">Zvědavý, velmi hravý a přátelský k lidem. Rád objevuje nové překážky ve výběhu.</p>
+          </div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item"><strong>Stav:</strong> <span class="badge bg-success">Volné</span></li>
+            <li class="list-group-item"><strong>Rodiče:</strong> Barnabáš a Mia</li>
+            <li class="list-group-item"><strong>K odběru od:</strong> 15. května 2026</li>
+          </ul>
+          <div class="card-body flex-row gap-4">
+            <a href="medvedi.html" class="card-link">Karty rodičů</a>
+            <a href="#" class="card-link" data-bs-toggle="modal" data-bs-target="#reservationModal">Zažádat o
+              rezervaci</a>
+          </div>
+        </div>
+
+        <div class="card" style="width: 23rem;">
+          <img src="mladata/cernoch_junior.jpg" class="card-img-top" alt="Černoch Jr.">
+          <div class="card-body">
+            <h1 class="card-title">Černoch Jr.</h1>
+            <p class="card-text">Klidnější povaha, má rád vodní hrátky a odpočinek v chladivém stínu.</p>
+          </div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item"><strong>Stav:</strong> <span class="badge bg-warning text-dark">Rezervace</span>
+            </li>
+            <li class="list-group-item"><strong>Rodiče:</strong> Černoch a Khalifa</li>
+            <li class="list-group-item"><strong>K odběru od:</strong> Ihned</li>
+          </ul>
+          <div class="card-body flex-row gap-4">
+            <a href="medvedi.html" class="card-link">Karty rodičů</a>
+            <a href="#" class="card-link text-muted disabled">V rezervaci</a>
+          </div>
+        </div>
+
+        <div class="card" style="width: 23rem;">
+          <img src="mladata/nosik_2.jpg" class="card-img-top" alt="Nosík II.">
+          <div class="card-body">
+            <h1 class="card-title">Nosík II.</h1>
+            <p class="card-text">Už dělá radost ve svém novém stálém domově v partnerské stanici.</p>
+          </div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item"><strong>Stav:</strong> <span class="badge bg-secondary">V novém domově</span>
+            </li>
+            <li class="list-group-item"><strong>Rodiče:</strong> Nosík a Mia</li>
+            <li class="list-group-item"><strong>Odešel do:</strong> ZOO Lesní Království</li>
+          </ul>
+          <div class="card-body flex-row gap-4">
+            <a href="medvedi.html" class="card-link">Karty rodičů</a>
+            <a href="#" class="card-link text-muted disabled">Adopce dokončena</a>
+          </div>
+        </div>
+      </div>
+
+
+      <h1>Plánované vrhy</h1>
+      <div class="card ">
+        <div class="card-body">
+          <div class="badge bg-info text-dark fs-lg">Očekáváme Léto 2026</div>
+          <p class="card-title fw-bold fs-xl">Vrh "A" – Jindra × Khalifa</p>
+          <p class="card-text text-muted mb-1"><strong>Předpokládané termíny:</strong> Červen / Červenec 2026</p>
+          <p class="card-text">Očekáváme mláďata s velmi klidnou povahou, vhodná pro rozsáhlé lesní výběhy a přírodní
+            rezervace. Skvělý genetický předpoklad pro pevné zdraví.</p>
+          <button type="button" class="btn btn-outline-primary rounded-pill mt-2" data-bs-toggle="modal"
+            data-bs-target="#waitlistModal">
+            Přidat se na čekací listinu
+          </button>
+        </div>
+      </div>
+
+
+      <div class="card">
+        <div class="card-body">
+          <div class="badge bg-info text-dark fs-lg">Očekáváme Podzim 2026</div>
+          <p class="card-title fw-bold fs-xl">Vrh "B" – Barnabáš × Khalifa</p>
+          <p class="card-text text-muted mb-1"><strong>Předpokládané termíny:</strong> Říjen 2026</p>
+          <p class="card-text">Předpoklad aktivních a průzkumných jedinců s výraznou stavbou těla. Linie se špičkovou
+            veterinární historií.</p>
+          <button type="button" class="btn btn-outline-primary rounded-pill mt-2" data-bs-toggle="modal"
+            data-bs-target="#waitlistModal">
+            Přidat se na čekací listinu
+          </button>
+        </div>
+      </div>
+
+      <div class="p-3 mb-2 bg-2">
+        <div class="card badge bg-info text-dark">
+          <div class="card-body">
+            <h1 class="card-title fw-bold">Co je zahrnuto v ceně / adopčním poplatku?</h1>
+            <p class="card-text text-muted mb-3">Kompletní balíček péče, který zajišťujeme ke každému mláděti:</p>
+            <div class="mb-0">
+              <p class="mb-2"><strong>Čip & Pas:</strong> Mikročip dle mezinárodních standardů a vystavený evropský pet
+                pas.</p>
+              <p class="mb-2"><strong>Očkování & Zdraví:</strong> Kompletní preventivní očkování, odčervení a potvrzená
+                DNA profilace.</p>
+              <p class="mb-0"><strong>Balíček & Servis:</strong> Startovací výbava na první dny + doživotní chovatelské
+                poradenství.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="p-3 mb-2 bg-2 py-4 justify-content-center align-items-center text-center">
+        <h1 class="fw-bold mb-2">Co je zahrnuto v ceně / adopčním poplatku?</h1>
+        <p class="text-muted mb-4">Kompletní balíček péče, který zajišťujeme ke každému mláděti:</p>
+
+        <div class="card mb-3">
+          <div class="card-body">
+            <span class="badge bg-info">1</span>
+            <strong>Čip & Pas:</strong> Mikročip dle mezinárodních standardů a vystavený evropský pet pas.
+          </div>
+        </div>
+
+        <div class="card mb-3">
+          <div class="card-body">
+            <span class="badge bg-info">2</span>
+            <strong>Očkování & Zdraví:</strong> Kompletní preventivní očkování, odčervení a potvrzená DNA profilace.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <span class="badge bg-info ">3</span>
+            <strong>Balíček & Servis:</strong> Startovací výbava na první dny + doživotní chovatelské poradenství.
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">Často kladené dotazy (FAQ)</div>
+        <div class="card-body">
+          <h1 class="card-title">Co je zahrnuto v adopčním poplatku</h1>
+          <p class="card-text">Kliknutím na jednotlivá tlačítka si můžete zobrazit podrobnosti k jednotlivým položkám:
+          </p>
+
+          <p class="d-inline-flex gap-1 mb-3">
+            <button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseWidthExample1" aria-expanded="false" aria-controls="collapseWidthExample1">
+              Jak probíhá platba a rezervační poplatek?
+            </button>
+          <div class="collapse collapse-horizontal" id="collapseWidthExample1">
+            <div class="card card-body">
+              Při podpisu rezervační smlouvy se hradí záloha (zpravidla 30 % z celkové částky). Zbývající část je
+              splatná nejpozději v den odběru převodem nebo v hotovosti.
+            </div>
+          </div>
+          <button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapseWidthExample2" aria-expanded="false" aria-controls="collapseWidthExample2">
+            Zajišťujete i bezpečnou dopravu?
+          </button>
+          <div class="collapse collapse-horizontal" id="collapseWidthExample2">
+            <div class="card card-body">
+              Preferujeme osobní odběr přímo v naší záchranné stanici. V odůvodněných případech a po dohodě lze domluvit
+              certifikovaný převoz do schválených rezervačních výběhů.
+            </div>
+          </div>
+          <button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapseWidthExample3" aria-expanded="false" aria-controls="collapseWidthExample3">
+            Co si připravit na první dny?
+          </button>
+          <div class="collapse collapse-horizontal" id="collapseWidthExample3">
+            <div class="card card-body">
+              Dostanete od nás startovací balíček obsahující krmivo na první dny a deku s pachem matky. Doma je potřeba
+              mít připravený bezpečný výběh, misky a základní enrichment prvky.
+            </div>
+          </div>
+          <p>
+
+        </div>
+      </div>
+    </div>
   </div>
-</div>
-</div>
-</div>
 
 </body>
+
 </html>
